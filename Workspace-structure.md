@@ -1,0 +1,1 @@
+**Light Matter** workspace is [an NX powered](https://nx.dev) monorepo, which contains all projects required to build an executable application in one place.
