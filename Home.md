@@ -17,3 +17,7 @@ Important 3rd party libraries:
 - [Husky](https://typicode.github.io/husky/) manages git hooks.
 - [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) is an icon set used throughout the application.
 - [Junie](https://www.jetbrains.com/junie/) is sometimes used as an AI aid.
+
+## Workspace structure
+
+Read [[Workspace structure]] page to understand how the workspace is structured and which responsibilities each project has, 
